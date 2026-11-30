@@ -1,5 +1,5 @@
 /**
- * The live register client ArkLaw uses: the Federal Register of Legislation API
+ * The live register client Draft360 uses: the Federal Register of Legislation API
  * (src/legal/frl.ts) plus parsing an Act's epub into sections and reading its
  * table of contents, with a small cache so the same Act is downloaded once per
  * session.

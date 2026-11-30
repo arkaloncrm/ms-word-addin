@@ -94,7 +94,7 @@ export async function communityRequestForm<T>(path: string, form: FormData): Pro
   throw new ApiError(
     "unknown",
     0,
-    "This feature is not available in ArkLaw yet.",
+    "This feature is not available in Draft360 yet.",
     "REQUIRES_ACCOUNT",
   );
 }

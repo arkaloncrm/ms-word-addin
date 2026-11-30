@@ -1,0 +1,55 @@
+{
+  "status": "provisional vector reconstruction; founder approval required",
+  "brand": "Draft360",
+  "tagline": "Inside Word. Beyond Word.",
+  "colors": {
+    "navy": "#0B2032",
+    "emerald": "#087B45",
+    "dark_background": "#071B2B",
+    "paper": "#FAFAF6",
+    "revision_red": "#C81E2D",
+    "dark_emerald": "#35C88B",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "wordmark": "outlined hybrid Noto Serif Bold D + Lato Heavy remainder",
+    "tagline": "Lato Italic",
+    "ui": "Lato, system-ui, sans-serif"
+  },
+  "gradient": {
+    "loop_front": {
+      "direction": "bottom-left to top-right",
+      "stops": [
+        "#00372D",
+        "#007B47",
+        "#23C875",
+        "#007B49"
+      ],
+      "offsets": [
+        0,
+        0.4,
+        0.78,
+        1
+      ]
+    },
+    "loop_back": {
+      "direction": "top-left to bottom-right",
+      "stops": [
+        "#3DEA87",
+        "#087B45",
+        "#003A2E"
+      ],
+      "offsets": [
+        0,
+        0.45,
+        1
+      ]
+    }
+  },
+  "minimums_proposed": {
+    "horizontal_with_tagline_px": 320,
+    "horizontal_no_tagline_px": 160,
+    "symbol_px": 16,
+    "clear_space_fraction_symbol_width": 0.25
+  }
+}

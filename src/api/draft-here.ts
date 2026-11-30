@@ -4,7 +4,7 @@ import type { Placement } from "@/features/drafthere/target";
 
 /**
  * "Draft here": ask the lawyer's own AI for one clause at the cursor. Runs only
- * in ArkLaw's community build (src/community/localRouter.ts handles this path);
+ * in Draft360's community build (src/community/localRouter.ts handles this path);
  * there is no hosted endpoint for it.
  */
 export const DRAFT_HERE_PATH = "/api/v1/drafting/clause/draft-here";

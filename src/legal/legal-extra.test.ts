@@ -7,7 +7,7 @@ import { officialTextFor } from "./officialText";
 import { untilCancelled } from "./register";
 import type { RegisterClient } from "./verify";
 
-describe("parseCitations (ArkLaw's jurisdiction tag)", () => {
+describe("parseCitations (Draft360's jurisdiction tag)", () => {
   it("keeps the jurisdiction written after the Act", () => {
     const [cth, nsw] = parseCitations("s 6 of the Privacy Act 1988 (Cth) and s 5B of the Civil Liability Act 2002 (NSW)");
     expect(cth).toEqual({ act: "Privacy Act 1988", sections: ["6"], jurisdiction: "Cth" });

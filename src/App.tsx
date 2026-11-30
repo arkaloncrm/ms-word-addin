@@ -102,7 +102,7 @@ function AppShell() {
         if (!alive) return;
         if (me.initialized === false) {
           setAuthNotice(
-            "You do not have a Vaquill AI account yet. Create one on the web, then sign in here.",
+            "You do not have an account yet.",
           );
           clearSession(); // -> subscribe fires user=null -> back to the login screen
         } else {
@@ -154,12 +154,12 @@ function AppShell() {
         <Header />
       ) : (
         <header className="appbar">
-          <span className="appbar__brand" title="ArkLaw">
+          <span className="appbar__brand" title="Draft360">
             <img
               src="/assets/icon-80.png"
               width={22}
               height={22}
-              alt="ArkLaw"
+              alt="Draft360"
               className="appbar__mark"
             />
           </span>

@@ -17,7 +17,7 @@ type CheckState =
   | { kind: "error" };
 
 /**
- * Settings > Updates. ArkLaw loads from its website, so updates normally arrive
+ * Settings > Updates. Draft360 loads from its website, so updates normally arrive
  * on their own the next time the pane opens; this lets a tester check now and
  * pick up a new version with one click, without reinstalling or restarting Word.
  */
@@ -37,9 +37,9 @@ export function UpdatesCard() {
     <div className="card settings-card">
       <h2 className="settings-heading">Updates</h2>
       <p className="small muted settings-heading__hint">
-        You're running ArkLaw {currentBuild.version}
+        You're running Draft360 {currentBuild.version}
         {built ? `, released ${built}` : ""}. New versions install themselves the next time you open
-        ArkLaw; check here to get one straight away. Nothing needs reinstalling.
+        Draft360; check here to get one straight away. Nothing needs reinstalling.
       </p>
       {state.kind === "latest" && (
         <p className="small" role="status" style={{ margin: 0 }}>
@@ -48,7 +48,7 @@ export function UpdatesCard() {
       )}
       {state.kind === "error" && (
         <p className="small muted" role="status" style={{ margin: 0 }}>
-          Couldn't check right now. Close and reopen ArkLaw to get the latest version.
+          Couldn't check right now. Close and reopen Draft360 to get the latest version.
         </p>
       )}
       {state.kind === "available" && (
@@ -56,7 +56,7 @@ export function UpdatesCard() {
           <p className="small" style={{ margin: 0 }}>
             A newer version is ready
             {formatBuildTime(state.latest.buildId) ? ` (released ${formatBuildTime(state.latest.buildId)})` : ""}.
-            Updating reloads ArkLaw; your document is not affected, but any open suggestion cards are cleared.
+            Updating reloads Draft360; your document is not affected, but any open suggestion cards are cleared.
           </p>
           <div className="row" style={{ gap: 8, marginTop: 8 }}>
             <Button variant="primary" size="sm" onClick={reloadPane}>

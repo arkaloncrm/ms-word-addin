@@ -36,13 +36,13 @@ export class IncompleteAnswerError extends Error {
 function incompleteMessage(finish: ChatFinish | "unreadable", stopReason?: string | null): string {
   switch (finish) {
     case "truncated":
-      return "The AI's answer was cut off before it finished (it reached its length limit), so ArkLaw has not used it. Please try again.";
+      return "The AI's answer was cut off before it finished (it reached its length limit), so Draft360 has not used it. Please try again.";
     case "refused":
-      return "The AI declined to answer this request, so ArkLaw has no result to show. Please try again or rephrase.";
+      return "The AI declined to answer this request, so Draft360 has no result to show. Please try again or rephrase.";
     case "unreadable":
-      return "The AI's answer could not be read, so ArkLaw has not used it. Please try again.";
+      return "The AI's answer could not be read, so Draft360 has not used it. Please try again.";
     default:
-      return `The AI's answer stopped before it finished${stopReason ? ` (${stopReason})` : ""}, so ArkLaw has not used it. Please try again.`;
+      return `The AI's answer stopped before it finished${stopReason ? ` (${stopReason})` : ""}, so Draft360 has not used it. Please try again.`;
   }
 }
 

@@ -274,7 +274,7 @@
   background: var(--border);
 }
 
-/* "A newer version of ArkLaw is ready" banner, under the top bar. Collapses to
+/* "A newer version of Draft360 is ready" banner, under the top bar. Collapses to
    nothing when there is no update. */
 .app-update:empty {
   display: none;

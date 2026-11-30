@@ -3,7 +3,7 @@
  *
  * The Edit flow reads only the document and an instruction, so a request like
  * "yes, can you insert this into the text" means nothing on its own: "this" is
- * the wording ArkLaw proposed in its last answer. These builders turn the chat
+ * the wording Draft360 proposed in its last answer. These builders turn the chat
  * into a self-contained instruction for the edit model, and keep a short label
  * for the transcript so the lawyer sees what they typed, not the whole prompt.
  */
@@ -66,7 +66,7 @@ export function proposalHandoff(
     ? `The lawyer asked in chat: "${clip(exchange.question, QUESTION_MAX)}"\n`
     : "";
   const instruction =
-    `${asked}ArkLaw proposed this in its answer:\n"""\n${clip(exchange.answer, PROPOSAL_MAX)}\n"""\n` +
+    `${asked}Draft360 proposed this in its answer:\n"""\n${clip(exchange.answer, PROPOSAL_MAX)}\n"""\n` +
     `Now the lawyer says: "${request.trim()}"\n` +
     `Carry out the lawyer's request using that answer: contract wording it proposes becomes edits to the document. ${WORDING_ONLY}`;
   return { instruction, display: request.trim() };
@@ -86,6 +86,6 @@ export function requestHandoff(
     `${text}\n\n` +
     `Recent conversation, for context only (do not copy its commentary into the document):\n` +
     (exchange.question.trim() ? `Lawyer: ${clip(exchange.question, QUESTION_MAX)}\n` : "") +
-    `ArkLaw: ${clip(exchange.answer, CONTEXT_MAX)}\n\n${WORDING_ONLY}`;
+    `Draft360: ${clip(exchange.answer, CONTEXT_MAX)}\n\n${WORDING_ONLY}`;
   return { instruction, display: text };
 }

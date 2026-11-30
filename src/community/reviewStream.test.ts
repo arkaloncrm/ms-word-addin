@@ -21,7 +21,7 @@ describe("Australian law reaches the AI", () => {
     );
     const system = vi.mocked(runJson).mock.calls[0][0];
     expect(system).toContain("assess it under the law of New South Wales, Australia");
-    expect(system).toContain("You are ArkLaw");
+    expect(system).toContain("You are Draft360");
   });
 
   it("assumes Australia when no state is set", async () => {

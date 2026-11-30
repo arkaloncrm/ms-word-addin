@@ -36,7 +36,7 @@ export function SignoffGate({
           <Badge tone="yellow">Part not reviewed</Badge>
         </div>
         <p className="small" style={{ margin: "4px 0 0" }}>
-          Part of this document was not reviewed, so ArkLaw cannot say it is clear to send. Review the
+          Part of this document was not reviewed, so Draft360 cannot say it is clear to send. Review the
           rest before relying on this result.
         </p>
       </Banner>

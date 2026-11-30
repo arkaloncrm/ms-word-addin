@@ -1,7 +1,7 @@
 /**
  * The "Draft here" sequence, with Word and the AI passed in so the whole flow
  * is tested without either: read the cursor, decide what to draft, ask the AI,
- * insert. "Try again" first removes the last version (only ArkLaw's own
+ * insert. "Try again" first removes the last version (only Draft360's own
  * insertion, never the lawyer's edits), then asks for a different one at the
  * same spot.
  */
@@ -24,8 +24,8 @@ export type DraftHereOutcome =
 export const TRY_AGAIN_GONE =
   "The last version was already accepted or removed, so Try again would add a second copy. Press Draft here to start again.";
 export const TRY_AGAIN_EDITED =
-  "You have changed the last version, so ArkLaw has left it alone (it never undoes your own edits). Remove it yourself if you want a fresh one, then press Draft here.";
-export const NOTHING_RETURNED = "ArkLaw did not return any wording. Press Draft here again.";
+  "You have changed the last version, so Draft360 has left it alone (it never undoes your own edits). Remove it yourself if you want a fresh one, then press Draft here.";
+export const NOTHING_RETURNED = "Draft360 did not return any wording. Press Draft here again.";
 
 export async function runDraftHere(
   deps: DraftHereDeps,

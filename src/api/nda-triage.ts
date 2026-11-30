@@ -57,7 +57,7 @@ export interface NdaTriageResult {
   effectiveClassification?: NdaClassification | null;
 }
 
-/** Screen a full NDA. Jurisdiction is the country ArkLaw works in (Australia). */
+/** Screen a full NDA. Jurisdiction is the country Draft360 works in (Australia). */
 export async function triageNda(
   args: { documentText: string; counterpartyName?: string; businessContext?: string },
   signal?: AbortSignal,

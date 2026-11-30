@@ -28,7 +28,7 @@ import { IncompleteAnswerError, runJson } from "./llm";
 
 /** Output budget for one review pass: thinking + the full JSON review. A real
  *  review of the 12-clause sample needed about 13,700 output tokens on Claude
- *  Opus 5.5 (ArkLaw Desktop, 17 Nov 2026), so 4,096 cut it off. */
+ *  Opus 5.5 (Draft360 Desktop, 17 Nov 2026), so 4,096 cut it off. */
 export const REVIEW_MAX_TOKENS = 32_000;
 
 /**

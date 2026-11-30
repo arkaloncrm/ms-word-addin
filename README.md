@@ -1,3 +1,20 @@
+# Draft360 (formerly ArkLaw)
+
+Draft360 is the product name from 1 December 2026. ArkLaw and Draft360 are the same product and the same development history.
+This repo is the Draft360 Word add-in: a fork of the open-source Vaquill AI for Word community edition (Apache 2.0),
+run in bring-your-own-AI mode with no Vaquill backend. Built for Australian lawyers; write user-facing copy in Australian English.
+
+- Live build: Railway project "Arklaw", service `ms-word-addin`, built from `Dockerfile.community` (settings in `.railway/railway.ts`).
+- Manifest: `manifest.arklaw.xml` (file name kept). Add-in Id `6fe7fe78-e078-441b-a21e-a0d68e20c573` must never change.
+- Keep these identifiers, they are stored in users' documents and browsers: `ArkLaw_clause_*` bookmarks,
+  `ArkLawReviewStatus/ReviewedAt/ReviewedBy/ContractType` properties, `ArkLawDraftHere/DraftNote/Drafted` tags, `arklaw.*` storage keys, `VITE_ARKLAW_*`.
+- Brand assets and their sources: `brand/ASSET-MAP.md`. Rollback tag: `pre-draft360`.
+- The Windows desktop app lives in a separate repo (ArkLaw-Desktop).
+
+The sections below are the upstream Vaquill documentation, kept for reference. Where they conflict with the notes above, the notes above win.
+
+---
+
 # Vaquill AI for Word
 
 ![Vaquill AI running in Microsoft Word, reviewing a contract and applying a grounded redline as a tracked change](assets/word-promo.png)

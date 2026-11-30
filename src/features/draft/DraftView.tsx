@@ -374,8 +374,8 @@ export function DraftView() {
             ? "Write one clause at your cursor, or generate a whole first-draft agreement."
             : "Generate a first-draft agreement and insert it into this document."}
         </p>
-        {/* Templates and saved drafts live in a hosted web app ArkLaw does not
-            have, so these links only show outside ArkLaw. */}
+        {/* Templates and saved drafts live in a hosted web app Draft360 does not
+            have, so these links only show outside Draft360. */}
         {!isCommunity() && (
           <p className="small muted" style={{ margin: 0 }}>
             <a href={`${config.appBase}/templates`} target="_blank" rel="noreferrer">
@@ -390,7 +390,7 @@ export function DraftView() {
         )}
       </div>
 
-      {/* One clause at the cursor (ArkLaw only: it runs on the lawyer's own AI
+      {/* One clause at the cursor (Draft360 only: it runs on the lawyer's own AI
           key; there is no hosted endpoint for it). */}
       {isCommunity() && (
         <>

@@ -1,19 +1,19 @@
 /**
  * "Try again" safety check, pure so it is tested without Word.
  *
- * Try again removes ArkLaw's last version before writing another. It must never
+ * Try again removes Draft360's last version before writing another. It must never
  * undo the lawyer's own work, so it compares the WHOLE drafted passage rather
  * than guessing which tracked change is whose (every change carries the
- * lawyer's own Word name, ArkLaw's included):
+ * lawyer's own Word name, Draft360's included):
  *  - "current": the passage as it reads now (all changes accepted) must be
- *    exactly the paragraphs ArkLaw wrote, in order. Any word the lawyer typed or
+ *    exactly the paragraphs Draft360 wrote, in order. Any word the lawyer typed or
  *    deleted, or a paragraph they split, changes this and stops Try again.
  *  - "original": the passage with all changes rejected must be empty, or just
- *    the [Draft: ...] note ArkLaw struck out. Anything else (for example a
+ *    the [Draft: ...] note Draft360 struck out. Anything else (for example a
  *    paragraph the lawyer already accepted) stops Try again.
  * Only on "reject" does src/office/draftHere.ts remove anything, and then only
  * the inserted text INSIDE the passage, never a whole tracked change: Word can
- * merge text the lawyer types next to the passage into ArkLaw's change.
+ * merge text the lawyer types next to the passage into Draft360's change.
  *
  * By design, blank lines and spacing inside the passage are not compared: they
  * carry no wording, and go with the passage the lawyer asked to replace.

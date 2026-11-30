@@ -1,6 +1,6 @@
 /**
  * Laws and standards the whole-document compliance check offers, Australian
- * first. In ArkLaw the check runs on the lawyer's own AI key (see
+ * first. In Draft360 the check runs on the lawyer's own AI key (see
  * src/community/localRouter.ts), which is told the full name and the blurb
  * through regulationForPrompt, not just the short value.
  */

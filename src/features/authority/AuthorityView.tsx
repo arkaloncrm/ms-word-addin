@@ -124,7 +124,7 @@ export function AuthorityView() {
     return (
       <div className="stack authority-view">
         {isCommunity() ? (
-          // ArkLaw checks case citations against CourtListener, a free database
+          // Draft360 checks case citations against CourtListener, a free database
           // of US court decisions. Say so plainly: Australian cases and
           // legislation are not checked yet (the Legal Sources build adds them).
           <ViewHeader

@@ -1,5 +1,5 @@
 /**
- * "Check for updates". ArkLaw is loaded fresh from its website each time the
+ * "Check for updates". Draft360 is loaded fresh from its website each time the
  * pane opens, so a new release normally arrives on its own. This covers the
  * two gaps: a pane left open for hours, and Word serving a cached copy. The
  * build writes dist/version.json; the pane compares it with its own build id
