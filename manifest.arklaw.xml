@@ -15,8 +15,8 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Draft360" />
   <Description DefaultValue="Contract review, tracked-change redlining and drafting inside Word, for Australian lawyers. Uses the AI provider you choose." />
-  <IconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png" />
+  <IconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png?v=draft360" />
+  <HighResolutionIconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png?v=draft360" />
   <SupportUrl DefaultValue="https://YOUR-DOMAIN.example.com/" />
 
   <!-- Only the origin you serve the add-in from. Calls to your AI provider
@@ -104,9 +104,9 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-16.png" />
-        <bt:Image id="Icon.32" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png" />
-        <bt:Image id="Icon.80" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png" />
+        <bt:Image id="Icon.16" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-16.png?v=draft360" />
+        <bt:Image id="Icon.32" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png?v=draft360" />
+        <bt:Image id="Icon.80" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png?v=draft360" />
       </bt:Images>
       <bt:Urls>
         <bt:Url id="Taskpane.Url" DefaultValue="https://YOUR-DOMAIN.example.com/index.html" />
