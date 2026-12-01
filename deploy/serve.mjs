@@ -1,4 +1,4 @@
-// ArkLaw static host for the community (bring-your-own-key) build.
+// Draft360 static host for the community (bring-your-own-key) build.
 //
 // Zero-dependency Node server used by Dockerfile.community. It serves the built
 // dist/ folder over plain HTTP on $PORT (the platform terminates TLS), applies the
@@ -157,5 +157,5 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(PORT, "0.0.0.0", () => {
-  console.log(`ArkLaw listening on ${PORT}, serving ${ROOT}`);
+  console.log(`Draft360 listening on ${PORT}, serving ${ROOT}`);
 });

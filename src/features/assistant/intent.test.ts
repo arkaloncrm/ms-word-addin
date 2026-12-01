@@ -98,7 +98,7 @@ describe("classifyIntent: comment bubbles (tester request, 24 Nov)", () => {
     expect(classifyIntent("put that in a comment on 9.1")).toMatchObject({ action: "edit", followUp: true });
   });
 
-  it("'comment on X explaining why...' asks ArkLaw to write it", () => {
+  it("'comment on X explaining why...' asks Draft360 to write it", () => {
     expect(classifyIntent("comment on the indemnity explaining why it is too broad")).toMatchObject({
       action: "edit",
       explicit: true,

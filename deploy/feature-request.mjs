@@ -1,4 +1,4 @@
-// "Suggest a feature" endpoint for the ArkLaw trial (community build only).
+// "Suggest a feature" endpoint for the Draft360 trial (community build only).
 //
 // The task pane POSTs a short request here; this server emails it to the owner
 // through Resend. The Resend key and the destination address live ONLY in the
@@ -7,7 +7,7 @@
 // Environment:
 //   RESEND_API_KEY        Resend API key (required to enable)
 //   FEATURE_REQUEST_TO    destination address (required to enable)
-//   FEATURE_REQUEST_FROM  sender, e.g. "ArkLaw <feedback@yourdomain>"; defaults
+//   FEATURE_REQUEST_FROM  sender, e.g. "Draft360 <feedback@yourdomain>"; defaults
 //                         to Resend's test sender, which only delivers to the
 //                         Resend account owner's own address
 //   FEATURE_REQUESTS      set to "off" to switch the feature off (the button
@@ -147,7 +147,7 @@ export function buildEmail(v, now = new Date()) {
   const firstLine = v.text.split("\n")[0].slice(0, 60);
   const sydney = now.toLocaleString("en-AU", { timeZone: "Australia/Sydney", dateStyle: "medium", timeStyle: "short" });
   const lines = [
-    "New ArkLaw feature request",
+    "New Draft360 feature request",
     "",
     v.text,
     "",
@@ -159,7 +159,7 @@ export function buildEmail(v, now = new Date()) {
     ...(v.host ? [`Word: ${v.host}`] : []),
   ];
   return {
-    subject: `ArkLaw feature request: ${firstLine}${v.text.length > firstLine.length ? "..." : ""}`,
+    subject: `Draft360 feature request: ${firstLine}${v.text.length > firstLine.length ? "..." : ""}`,
     text: lines.join("\n"),
     replyTo: EMAIL.test(v.contact) ? v.contact : undefined,
   };
@@ -171,7 +171,7 @@ async function sendEmail(env, mail) {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      from: env.FEATURE_REQUEST_FROM || "ArkLaw <onboarding@resend.dev>",
+      from: env.FEATURE_REQUEST_FROM || "Draft360 <onboarding@resend.dev>",
       to: [env.FEATURE_REQUEST_TO],
       subject: mail.subject,
       text: mail.text,

@@ -6,17 +6,17 @@
   xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
   xsi:type="TaskPaneApp">
 
-  <!-- ArkLaw manifest. Built on the open-source Vaquill AI for Word community edition (Apache-2.0).
+  <!-- Draft360 manifest. Built on the open-source Vaquill AI for Word community edition (Apache-2.0).
        YOUR-DOMAIN.example.com is replaced with the live host automatically when this file is
        downloaded from /manifest.xml on the running site (see deploy/serve.mjs). -->
   <Id>6fe7fe78-e078-441b-a21e-a0d68e20c573</Id>
-  <Version>1.0.0.0</Version>
-  <ProviderName>Arkalon</ProviderName>
+  <Version>1.1.0.0</Version>
+  <ProviderName>Draft360</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
-  <DisplayName DefaultValue="ArkLaw" />
-  <Description DefaultValue="Bring-your-own-key contract review, drafting, and document tools inside Word. Runs against your own AI provider; no hosted backend." />
-  <IconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png" />
+  <DisplayName DefaultValue="Draft360" />
+  <Description DefaultValue="Contract review, tracked-change redlining and drafting inside Word, for Australian lawyers. Uses the AI provider you choose." />
+  <IconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png?v=draft360" />
+  <HighResolutionIconUrl DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png?v=draft360" />
   <SupportUrl DefaultValue="https://YOUR-DOMAIN.example.com/" />
 
   <!-- Only the origin you serve the add-in from. Calls to your AI provider
@@ -104,22 +104,22 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-16.png" />
-        <bt:Image id="Icon.32" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png" />
-        <bt:Image id="Icon.80" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png" />
+        <bt:Image id="Icon.16" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-16.png?v=draft360" />
+        <bt:Image id="Icon.32" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-32.png?v=draft360" />
+        <bt:Image id="Icon.80" DefaultValue="https://YOUR-DOMAIN.example.com/assets/icon-80.png?v=draft360" />
       </bt:Images>
       <bt:Urls>
         <bt:Url id="Taskpane.Url" DefaultValue="https://YOUR-DOMAIN.example.com/index.html" />
         <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://YOUR-DOMAIN.example.com/" />
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="GetStarted.Title" DefaultValue="ArkLaw is ready" />
-        <bt:String id="Vaquill.Group.Label" DefaultValue="ArkLaw" />
-        <bt:String id="Vaquill.OpenPane.Label" DefaultValue="Open ArkLaw" />
-        <bt:String id="Vaquill.Context.Label" DefaultValue="Review with ArkLaw" />
+        <bt:String id="GetStarted.Title" DefaultValue="Draft360 is ready" />
+        <bt:String id="Vaquill.Group.Label" DefaultValue="Draft360" />
+        <bt:String id="Vaquill.OpenPane.Label" DefaultValue="Open Draft360" />
+        <bt:String id="Vaquill.Context.Label" DefaultValue="Review with Draft360" />
       </bt:ShortStrings>
       <bt:LongStrings>
-        <bt:String id="GetStarted.Description" DefaultValue="Open the pane to review this contract, apply grounded redlines, and draft clauses with your own AI key." />
+        <bt:String id="GetStarted.Description" DefaultValue="Open the pane to review this contract, apply tracked-change redlines and draft clauses." />
         <bt:String id="Vaquill.OpenPane.Tip" DefaultValue="Review the open contract, apply tracked-change redlines, and run drafting and document tools." />
       </bt:LongStrings>
     </Resources>

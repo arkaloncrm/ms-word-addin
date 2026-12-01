@@ -47,7 +47,7 @@ function PlaybookRow({
  * document: open one to insert a rung, or run it against the document. Playbook
  * MANAGEMENT - create, rename, set-default, delete, versioning, analytics -
  * lives in the hosted web app when there is one; `manageHref` deep-links to it.
- * ArkLaw has no web app, so it leaves `manageHref` out.
+ * Draft360 has no web app, so it leaves `manageHref` out.
  *
  * Each row surfaces the real metadata the API emits: the per-contract-type
  * default (`isDefault`), an org-sharing flag (`organizationId` -> "Shared"
@@ -69,7 +69,7 @@ export function PlaybookLibrary({
   onRun?: (id: string) => void;
   /**
    * Deep-link to playbook management (create / edit / delete) in a hosted web
-   * app. ArkLaw has none, so it passes nothing: no "Manage" link is shown and
+   * app. Draft360 has none, so it passes nothing: no "Manage" link is shown and
    * the empty state points at "New playbook from this contract" instead.
    */
   manageHref?: string;

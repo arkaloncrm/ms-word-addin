@@ -1,14 +1,14 @@
-ArkLaw third-party notices
+Draft360 third-party notices
 ==========================
 
-ArkLaw is built on the Vaquill AI Word add-in (Apache License 2.0); see LICENSE
+Draft360 (formerly ArkLaw) is built on the Vaquill AI Word add-in (Apache License 2.0); see LICENSE
 and NOTICE in the source repository.
 
 The "Law cited" feature includes code adapted from australian-law-mcp
 (https://github.com/ChangkeunJ/australian-law-mcp, commit 96318e4), used under
 the MIT licence below.
 
-Legislation text shown by ArkLaw comes from the Federal Register of Legislation
+Legislation text shown by Draft360 comes from the Federal Register of Legislation
 (https://www.legislation.gov.au) under the Creative Commons Attribution 4.0
 International licence (https://creativecommons.org/licenses/by/4.0/).
 

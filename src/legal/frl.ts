@@ -1,13 +1,13 @@
 // Adapted from australian-law-mcp (https://github.com/ChangkeunJ/australian-law-mcp,
 // src/frl.ts at commit 96318e4), Copyright (c) 2026 ChangkeunJ, MIT licence: see
-// LICENSE-australian-law-mcp.txt in this folder. Changed for ArkLaw: runs in the
+// LICENSE-australian-law-mcp.txt in this folder. Changed for Draft360: runs in the
 // Word task pane (browser fetch, so no user-agent header and a shorter timeout),
-// keeps only the calls ArkLaw uses, and refuses an Act file too large to open in
+// keeps only the calls Draft360 uses, and refuses an Act file too large to open in
 // the pane.
 //
 // Client for the Federal Register of Legislation OData API.
 // No auth, no key. Content is CC BY 4.0: https://www.legislation.gov.au/terms-of-use
-// The API allows calls from ArkLaw's web address (checked 20 Nov 2026).
+// The API allows calls from Draft360's web address (checked 20 Nov 2026).
 //
 // Quirks confirmed by probing the live API (2026-08-20, by the original author):
 // - datetime function parameters must omit the trailing Z or the server
@@ -85,7 +85,7 @@ async function request(path: string, signal?: AbortSignal): Promise<Response> {
     if (signal?.aborted) throw abortError();
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
-    // ArkLaw: the caller's cancel stops the request, including reading its body.
+    // Draft360: the caller's cancel stops the request, including reading its body.
     const onAbort = () => controller.abort();
     signal?.addEventListener('abort', onAbort, { once: true });
     try {

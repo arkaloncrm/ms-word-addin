@@ -8,7 +8,7 @@
  *    on its own line, or the line above the heading
  *  - an empty line just below a heading
  * Anything else (a full paragraph of existing text, a table) is refused with a
- * plain reason, so ArkLaw never writes over or into text it was not asked to.
+ * plain reason, so Draft360 never writes over or into text it was not asked to.
  */
 
 /** What Word reports about the cursor (see src/office/draftHere.ts). */

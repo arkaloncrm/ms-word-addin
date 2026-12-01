@@ -9,7 +9,7 @@ export function AiProvidersCard() {
     <div className="card settings-card">
       <h2 className="settings-heading">AI provider</h2>
       <p className="small muted settings-heading__hint">
-        ArkLaw uses your own AI key. Switch providers or update your key here.
+        Draft360 uses your own AI key. Switch providers or update your key here.
       </p>
       <ProviderKeyForm />
     </div>

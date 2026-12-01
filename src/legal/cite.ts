@@ -1,6 +1,6 @@
 // Adapted from australian-law-mcp (https://github.com/ChangkeunJ/australian-law-mcp,
 // src/cite.ts at commit 96318e4), Copyright (c) 2026 ChangkeunJ, MIT licence: see
-// LICENSE-australian-law-mcp.txt in this folder. Changed for ArkLaw: the
+// LICENSE-australian-law-mcp.txt in this folder. Changed for Draft360: the
 // jurisdiction tag ("(Cth)", "(NSW)" ...) is now kept on each citation, so a
 // state Act is never checked against the Commonwealth register and reported as
 // missing. Also (21 Nov 2026): subsection citations ("subsection 6(1)",
@@ -24,7 +24,7 @@ export interface Citation {
   // because they are not the act's own numbered sections, so checking them
   // against the principal act would report a real provision as missing.
   scheduled?: string[];
-  /** ArkLaw: the jurisdiction tag written after the name, e.g. "Cth" or "NSW". */
+  /** Draft360: the jurisdiction tag written after the name, e.g. "Cth" or "NSW". */
   jurisdiction?: string;
 }
 
@@ -42,10 +42,10 @@ const ACT_NAME = new RegExp(
 // en dash or em dash between two numbers is a range instead. The letter suffix
 // runs long in practice — Crimes Act "3ZQZB", ITAA 1936 "159GZZZZH".
 const NUM = String.raw`\d+[A-Z]{0,8}(?:[-‐‑.]\d+[A-Z]{0,8})?`;
-// ArkLaw: a subsection or paragraph tail ("6(1)", "6(1)(a)") is read past, so
+// Draft360: a subsection or paragraph tail ("6(1)", "6(1)(a)") is read past, so
 // the citation binds to its section, which is what the register checks.
 const SUB = String.raw`(?:\([0-9A-Z]{1,4}\))*`;
-// ArkLaw: "subsection 6(1)" and "sub-section 6(1)" cite section 6.
+// Draft360: "subsection 6(1)" and "sub-section 6(1)" cite section 6.
 const LABEL = String.raw`sub-?sections?|sections?|ss?|§|regulations?|regs?|rules?|clauses?|cls?`;
 const SECTION_REF = new RegExp(
   String.raw`\b(?:${LABEL})\s*\.?\s*(${NUM})${SUB}(?:\s*[–—]\s*(${NUM})${SUB})?`,
@@ -111,7 +111,7 @@ function bridges(gap: string, sectionFirst: boolean): boolean {
 }
 
 export function parseCitations(answer: string): Citation[] {
-  // ArkLaw: answers are markdown, and Act names usually come in italics
+  // Draft360: answers are markdown, and Act names usually come in italics
   // ("*Privacy Act 1988* (Cth)"). The markers would sit between a section and
   // its Act and stop them binding, so they are read past.
   const text = answer.replace(/[*_]+/g, '');
@@ -124,7 +124,7 @@ export function parseCitations(answer: string): Citation[] {
   );
   const byAct = new Map<string, Set<string>>();
   const scheduledByAct = new Map<string, Set<string>>();
-  // ArkLaw: the first jurisdiction tag written against each act.
+  // Draft360: the first jurisdiction tag written against each act.
   const jurisdictionOf = new Map<string, string>();
   for (const act of acts) {
     if (!byAct.has(act.value)) byAct.set(act.value, new Set());

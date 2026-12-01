@@ -82,7 +82,7 @@ export function ContextMenu({
   }, [onClose]);
 
   // These three sources (case law, matter documents, web search) need a backend
-  // ArkLaw does not have yet. Show them locked (rather than as live toggles that
+  // Draft360 does not have yet. Show them locked (rather than as live toggles that
   // would silently do nothing) and keep the attach-file section below, which
   // works on-device.
   const community = isCommunity();
@@ -141,7 +141,7 @@ export function ContextMenu({
         })}
         {community ? (
           <p className="ctx-menu__note small muted">
-            Case law, matter documents and web search are not in ArkLaw yet. Attach a file below
+            Case law, matter documents and web search are not in Draft360 yet. Attach a file below
             to add your own context.
           </p>
         ) : (

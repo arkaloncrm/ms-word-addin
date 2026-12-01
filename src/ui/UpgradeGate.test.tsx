@@ -3,11 +3,11 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { UpgradeGate, UpgradeLink } from "./UpgradeGate";
 import { Header } from "./Header";
 
-describe("locked features in ArkLaw", () => {
-  it("say Not in ArkLaw yet and link nowhere", () => {
+describe("locked features in Draft360", () => {
+  it("say Not in Draft360 yet and link nowhere", () => {
     const card = renderToStaticMarkup(<UpgradeGate title="Client rules">Standing positions.</UpgradeGate>);
     expect(card).toContain("Client rules");
-    expect(card).toContain("Standing positions. Not in ArkLaw yet.");
+    expect(card).toContain("Standing positions. Not in Draft360 yet.");
     expect(card).not.toContain("<a");
     expect(card).not.toContain("vaquill");
 
@@ -18,7 +18,7 @@ describe("locked features in ArkLaw", () => {
       </UpgradeGate>,
     );
     expect(unlockable).toContain("Add your token in Settings.");
-    expect(unlockable).not.toContain("Not in ArkLaw yet");
+    expect(unlockable).not.toContain("Not in Draft360 yet");
 
     const link = renderToStaticMarkup(<UpgradeLink label="Matters" />);
     expect(link).toContain("Matters");
@@ -28,9 +28,9 @@ describe("locked features in ArkLaw", () => {
 });
 
 describe("Header", () => {
-  it("shows the ArkLaw name", () => {
+  it("shows the Draft360 name", () => {
     const html = renderToStaticMarkup(<Header />);
-    expect(html).toContain("ArkLaw");
+    expect(html).toContain("Draft360");
     expect(html).not.toContain("Vaquill");
   });
 });

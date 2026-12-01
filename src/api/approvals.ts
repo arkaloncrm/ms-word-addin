@@ -68,7 +68,7 @@ export class InsufficientAuthorityError extends Error {
   constructor(approvalLevel: ApprovalLevel, message?: string) {
     super(
       message ||
-        `Your account does not have ${approvalLevel} authority to sign this off. Ask someone with the required authority to approve it in Vaquill AI.`,
+        `Your account does not have ${approvalLevel} authority to sign this off. Ask someone with the required authority to approve it.`,
     );
     this.name = "InsufficientAuthorityError";
     this.approvalLevel = approvalLevel;

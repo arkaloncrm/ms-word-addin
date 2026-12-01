@@ -27,7 +27,7 @@ describe("buildEmail", () => {
   const now = new Date("2026-11-24T01:00:00Z");
   it("carries the request, how it was entered, who, when and the version", () => {
     const m = buildEmail({ text: "Pick a state per document", source: "dictated", contact: "", version: "0.1.0 (community)", host: "PC 16.0" }, now);
-    expect(m.subject).toBe("ArkLaw feature request: Pick a state per document");
+    expect(m.subject).toBe("Draft360 feature request: Pick a state per document");
     expect(m.text).toContain("Pick a state per document");
     expect(m.text).toContain("Entered: dictated");
     expect(m.text).toContain("From: not given");
@@ -40,7 +40,7 @@ describe("buildEmail", () => {
   it("sets reply-to only for a real-looking email, and keeps the subject to one line", () => {
     const m = buildEmail({ text: "Line one\nline two", source: "typed", contact: "tester@example.com", version: "", host: "" }, now);
     expect(m.replyTo).toBe("tester@example.com");
-    expect(m.subject).toBe("ArkLaw feature request: Line one...");
+    expect(m.subject).toBe("Draft360 feature request: Line one...");
     expect(m.subject).not.toMatch(/\n/);
   });
 });

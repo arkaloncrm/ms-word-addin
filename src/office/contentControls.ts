@@ -12,7 +12,7 @@ import { findRanges } from "./search";
 
 export const VAQUILL_TAG = "arklaw";
 
-/** Tag used by the build ArkLaw was forked from; still matched so older fields can be unlocked. */
+/** Tag used by the build Draft360 was forked from; still matched so older fields can be unlocked. */
 const LEGACY_TAG = "vaquill";
 
 export interface TagFieldsResult {

@@ -1,0 +1,11 @@
+:root {
+  --draft360-navy: #0B2032;
+  --draft360-emerald: #087B45;
+  --draft360-dark-background: #071B2B;
+  --draft360-paper: #FAFAF6;
+  --draft360-revision-red: #C81E2D;
+  --draft360-dark-emerald: #35C88B;
+  --draft360-white: #FFFFFF;
+  --draft360-font: Lato, system-ui, sans-serif;
+  --draft360-loop: linear-gradient(to top right, #00372D 0%, #007B47 40%, #23C875 78%, #007B49 100%);
+}

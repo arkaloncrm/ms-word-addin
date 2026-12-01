@@ -28,13 +28,13 @@
   /* ---- Accent: Fluent 2 communication blue, so the pane reads as native
      Office. The Vaquill brand lives in the leaf logo, not the UI chrome
      (this mirrors how real Office add-ins are themed). ---- */
-  --brand-primary: #0f6cbd; /* colorBrandBackground */
-  --brand-hover: #115ea3; /* colorBrandBackgroundHover */
-  --brand-pressed: #0f548c; /* colorBrandBackgroundPressed */
-  --brand-tint: #ebf3fc; /* colorBrandBackground2 - selected fill */
-  --brand-tint-strong: #cfe4fa;
-  --brand-border: #b4d6fa;
-  --brand-fg: #0f6cbd; /* colorBrandForeground1 - links/selected text */
+  --brand-primary: #087b45; /* colorBrandBackground */
+  --brand-hover: #066a3b; /* colorBrandBackgroundHover */
+  --brand-pressed: #055630; /* colorBrandBackgroundPressed */
+  --brand-tint: #e7f3ec; /* colorBrandBackground2 - selected fill */
+  --brand-tint-strong: #c9e6d5;
+  --brand-border: #9fd0b4;
+  --brand-fg: #087b45; /* colorBrandForeground1 - links/selected text */
   --on-brand: #ffffff;
   --focus-inner: #ffffff;
   --focus-outer: #000000;

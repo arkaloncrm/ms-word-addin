@@ -64,8 +64,8 @@ describe("draftHerePrompt", () => {
 });
 
 describe("GROUNDING (who the AI is)", () => {
-  it("is ArkLaw, for Australian lawyers, under Australian law", () => {
-    expect(GROUNDING).toContain("You are ArkLaw");
+  it("is Draft360, for Australian lawyers, under Australian law", () => {
+    expect(GROUNDING).toContain("You are Draft360");
     expect(GROUNDING).toContain("Australian lawyers");
     expect(GROUNDING).toContain("assume Australian law");
     expect(GROUNDING).toContain("Australian English");

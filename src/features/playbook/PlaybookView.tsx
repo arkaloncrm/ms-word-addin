@@ -32,7 +32,7 @@ export function PlaybookView({
   // When true (in the detail view), show the fit report for the open playbook.
   const [showFit, setShowFit] = useState(false);
   // Playbook management (create / edit / delete) lives in the hosted web app;
-  // the pane is for USING a playbook on the open document. ArkLaw has no web
+  // the pane is for USING a playbook on the open document. Draft360 has no web
   // app, so there is no management link.
   const manageHref = isCommunity() ? undefined : `${config.appBase}/playbooks`;
 

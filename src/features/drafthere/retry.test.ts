@@ -5,7 +5,7 @@ const OURS = ["On termination, the Supplier must:", "(a) return all Customer Dat
 const AS_WRITTEN = OURS.join("\r") + "\r";
 
 describe("checkRetry", () => {
-  it("removes ArkLaw's version when it is exactly as written", () => {
+  it("removes Draft360's version when it is exactly as written", () => {
     expect(checkRetry({ current: AS_WRITTEN, original: "", insertedCount: 4 }, OURS, "")).toBe("reject");
     // After a run-in heading the passage starts with a space.
     expect(checkRetry({ current: " Customer Data must be deleted.", original: "", insertedCount: 1 }, ["Customer Data must be deleted."], "")).toBe(
@@ -27,7 +27,7 @@ describe("checkRetry", () => {
   it("touches nothing when the lawyer split a paragraph with Enter", () => {
     const split = AS_WRITTEN.replace("(a) return all", "(a) return\rall");
     expect(checkRetry({ current: split, original: "", insertedCount: 5 }, OURS, "")).toBe("edited");
-    // One-paragraph draft (nothing ArkLaw split), lawyer presses Enter inside it.
+    // One-paragraph draft (nothing Draft360 split), lawyer presses Enter inside it.
     expect(
       checkRetry(
         { current: "Customer data must be deleted\rwithin [30] days.", original: "", insertedCount: 2 },

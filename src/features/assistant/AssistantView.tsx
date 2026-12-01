@@ -501,7 +501,7 @@ export function AssistantView({
   }
 
   // Hand an Ask-mode request to the Edit flow with the chat it depends on: a
-  // follow-up ("insert this") applies the wording ArkLaw last proposed; a fresh
+  // follow-up ("insert this") applies the wording Draft360 last proposed; a fresh
   // request carries the recent exchange as background.
   function runEditFromAsk(text: string, followUp: boolean) {
     const ex = lastExchange(state.messages);

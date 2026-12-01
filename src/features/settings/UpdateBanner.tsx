@@ -6,7 +6,7 @@ import { currentBuild, fetchLatestBuild, isNewerBuild, reloadPane } from "@/lib/
 const CHECK_EVERY_MS = 30 * 60 * 1000;
 
 /**
- * A quiet banner when a newer ArkLaw is live while this pane is open (or Word
+ * A quiet banner when a newer Draft360 is live while this pane is open (or Word
  * served an old cached copy). Checks on open and every 30 minutes; one click
  * reloads the pane. Never reloads by itself, so nothing on screen is lost
  * without the lawyer choosing it.
@@ -33,7 +33,7 @@ export function UpdateBanner() {
   return (
     <Banner tone="info">
       <p className="small" style={{ margin: 0 }}>
-        A newer version of ArkLaw is ready. Update when convenient: it reloads ArkLaw (your document is
+        A newer version of Draft360 is ready. Update when convenient: it reloads Draft360 (your document is
         not affected).
       </p>
       <div className="row" style={{ gap: 8, marginTop: 8 }}>

@@ -1,9 +1,9 @@
 // Adapted from australian-law-mcp (https://github.com/ChangkeunJ/australian-law-mcp,
 // src/text.ts at commit 96318e4), Copyright (c) 2026 ChangkeunJ, MIT licence: see
-// LICENSE-australian-law-mcp.txt in this folder. Changed for ArkLaw: the epub is
+// LICENSE-australian-law-mcp.txt in this folder. Changed for Draft360: the epub is
 // opened with JSZip (already shipped with the add-in) instead of fflate, so it is
 // asynchronous; the version-diff helpers are left out; tocSectionNumbers (end of
-// file) and ActText.toc are ArkLaw additions.
+// file) and ActText.toc are Draft360 additions.
 //
 // Turns an FRL epub into provision-level text.
 //
@@ -40,7 +40,7 @@ export interface Provision {
 export interface ActText {
   provisions: Provision[];
   endnotes: string;
-  /** ArkLaw: section numbers from the Act's own table of contents (see tocSectionNumbers). */
+  /** Draft360: section numbers from the Act's own table of contents (see tocSectionNumbers). */
   toc?: string[];
 }
 
@@ -329,13 +329,13 @@ export function nearest(act: ActText, sectionNo: string, count = 3): Provision[]
 }
 
 // ---------------------------------------------------------------------------
-// ArkLaw addition (not in australian-law-mcp): the Act's own table of contents.
+// Draft360 addition (not in australian-law-mcp): the Act's own table of contents.
 //
 // A section missing from the parsed provisions might be a gap in the parse
 // rather than a section that does not exist. The register's epubs carry a
 // contents list (TOC5 lines, one per section, "6  Interpretation"), and on four
 // real Acts checked on 20 Nov 2026 (Privacy, Corporations, Fair Work, Spam) it
-// listed exactly the sections the parser found. ArkLaw only calls a section
+// listed exactly the sections the parser found. Draft360 only calls a section
 // "not in this Act" when this independent list agrees.
 // ---------------------------------------------------------------------------
 

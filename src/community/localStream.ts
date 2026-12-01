@@ -17,7 +17,7 @@ export function askEndNote(finish: ChatFinish): string {
     case "complete":
       return "";
     case "truncated":
-      return "\n\n**Note: this answer was cut off because it reached the length limit.** Ask a narrower question, or ask ArkLaw to continue.";
+      return "\n\n**Note: this answer was cut off because it reached the length limit.** Ask a narrower question, or ask Draft360 to continue.";
     case "refused":
       return "\n\n**Note: the AI declined to answer this.** Try rephrasing the question.";
     default:

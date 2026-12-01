@@ -152,7 +152,7 @@ export function DraftHereCard() {
       <div className="stack" style={{ gap: 2 }}>
         <strong>Draft here</strong>
         <span className="small muted">
-          Put your cursor on a clause heading (for example "Return of Data") or a [Draft: ...] note. ArkLaw
+          Put your cursor on a clause heading (for example "Return of Data") or a [Draft: ...] note. Draft360
           writes just that clause, in this contract's defined terms, as a tracked change.
         </span>
       </div>

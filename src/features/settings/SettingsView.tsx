@@ -313,10 +313,10 @@ export function SettingsView({
 
       <div className="settings-footer">
         {/* These pages belong to the hosted product this add-in was forked from.
-            ArkLaw has no support, privacy or terms pages of its own yet, so it
+            Draft360 has no support, privacy or terms pages of its own yet, so it
             shows only its name and version. */}
         {isCommunity() ? (
-          <span className="small muted">ArkLaw</span>
+          <span className="small muted">Draft360</span>
         ) : (
           <>
             <a className="settings-footer__link" href={SUPPORT_URL} target="_blank" rel="noreferrer">

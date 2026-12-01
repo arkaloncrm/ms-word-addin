@@ -17,7 +17,7 @@ export type Intent =
    * it into the text", "apply these changes"), so the Edit flow runs straight
    * away. It only drafts cards; nothing touches the document until the lawyer
    * applies a card, so this is still never a silent change.
-   * `followUp`: the request points back at wording ArkLaw already proposed
+   * `followUp`: the request points back at wording Draft360 already proposed
    * ("insert this", "apply that"), so that earlier answer is the instruction.
    */
   | { action: "edit"; explicit?: boolean; followUp?: boolean }
@@ -123,7 +123,7 @@ const APPLY_CHANGES =
 
 // A request for a Word comment (margin bubble): "put a comment on 9.1 explaining
 // why", "add comment bubbles to the changes", "leave a note for the other side".
-// ArkLaw drafts the comment text; the lawyer adds it from a card.
+// Draft360 drafts the comment text; the lawyer adds it from a card.
 const COMMENT_REQUEST =
   /\b(?:add|put|leave|insert|write|make|drop|place|attach|include|draft)\b[^.?!]{0,50}?\b(?:comments?|notes?|bubbles?)\b/i;
 
@@ -140,7 +140,7 @@ const INSERT_VERB = /\binsert\b/i;
 const DEICTIC =
   /\b(?:this|that|it|these|those|them|the above|your (?:suggestions?|versions?|rewrites?|drafts?|wording|clauses?|amendments?|changes?|edits?|definitions?))\b/i;
 
-// ...unless the same message asks ArkLaw to come up with new wording first, in
+// ...unless the same message asks Draft360 to come up with new wording first, in
 // which case "it" is the thing being asked for, not an earlier answer.
 const ASKS_FOR_NEW = /\b(?:suggest|draft|propose|write|come up with|give me|create)\b/i;
 
@@ -178,7 +178,7 @@ export function classifyIntent(text: string): Intent {
     // The quick literal path (no AI) only for a note the lawyer spelled out
     // ("comment on 9.1: check the cap") or a short target ("flag the
     // indemnity"). "comment on the indemnity explaining why it is too broad"
-    // asks ArkLaw to WRITE the comment, so it goes to the drafting flow below.
+    // asks Draft360 to WRITE the comment, so it goes to the drafting flow below.
     // A bare clause number ("clause 9.1") is not searchable text when Word
     // numbers the clauses itself, so that also goes to drafting, which anchors
     // the comment on the clause's own words.

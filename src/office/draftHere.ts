@@ -8,8 +8,8 @@
  * 2. insertDraftHere() writes the clause there as a TRACKED change (tracking is
  *    switched on for the insert and restored after), leaves the new text
  *    selected, and bookmarks it.
- * 3. removeLastDraft() removes ArkLaw's own inserted text inside that bookmark,
- *    only when the passage is exactly as ArkLaw wrote it (never the lawyer's
+ * 3. removeLastDraft() removes Draft360's own inserted text inside that bookmark,
+ *    only when the passage is exactly as Draft360 wrote it (never the lawyer's
  *    edits), which is what "Try again" does before writing another version.
  *
  * Hidden bookmarks (names starting "_") do not show in Word's Bookmark list and
@@ -82,7 +82,7 @@ export async function readCursor(opts: { mark?: boolean } = {}): Promise<CursorP
  * them, and bookmark them for "Try again".
  */
 export async function insertDraftHere(target: DraftTarget, blocks: string[]): Promise<{ noteLeft: boolean }> {
-  if (blocks.length === 0) throw new OfficeError("ArkLaw did not return any wording. Press Try again.");
+  if (blocks.length === 0) throw new OfficeError("Draft360 did not return any wording. Press Try again.");
   // A note that was used but is not struck out stays in the contract; the panel
   // tells the lawyer to delete it.
   let noteLeft =
@@ -96,14 +96,14 @@ export async function insertDraftHere(target: DraftTarget, blocks: string[]): Pr
       await context.sync();
       if (place.isNullObject) {
         throw new OfficeError(
-          "ArkLaw lost track of where your cursor was. Put it back on the heading and press Draft here again.",
+          "Draft360 lost track of where your cursor was. Put it back on the heading and press Draft here again.",
         );
       }
       const para = place.paragraphs.getFirst();
       para.load("style,styleBuiltIn,isListItem");
       await context.sync();
       const headingStyled = isHeadingStyle(para.styleBuiltIn as string, para.style);
-      // Paragraphs ArkLaw creates, checked for list numbering after the insert.
+      // Paragraphs Draft360 creates, checked for list numbering after the insert.
       const created: Word.Paragraph[] = [];
 
       const priorMode = doc.changeTrackingMode;
@@ -203,7 +203,7 @@ export async function insertDraftHere(target: DraftTarget, blocks: string[]): Pr
 
 /**
  * Remove the last drafted version, but only if the passage is still exactly as
- * ArkLaw wrote it (see checkRetry). Returns "gone" when there is nothing left to
+ * Draft360 wrote it (see checkRetry). Returns "gone" when there is nothing left to
  * reject (the lawyer accepted or deleted it) and "edited" when the lawyer has
  * changed it, in which case nothing is touched: Try again never undoes the
  * lawyer's own edits and never adds a second copy.
@@ -238,7 +238,7 @@ export async function removeLastDraft(previous: string[], note: string): Promise
       await context.sync();
       const priorMode = doc.changeTrackingMode;
       try {
-        // Tracking off, so removing ArkLaw's own insertion leaves no deletion mark.
+        // Tracking off, so removing Draft360's own insertion leaves no deletion mark.
         doc.changeTrackingMode = Word.ChangeTrackingMode.off;
         await context.sync();
         for (const p of parts) if (!p.isNullObject) p.delete();

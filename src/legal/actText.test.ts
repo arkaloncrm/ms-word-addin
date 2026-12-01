@@ -1,7 +1,7 @@
 // @ts-nocheck: the original author's tests are plain JavaScript, kept as written.
 // Copied from australian-law-mcp (https://github.com/ChangkeunJ/australian-law-mcp,
 // test/text.test.mjs at commit 96318e4), Copyright (c) 2026 ChangkeunJ, MIT licence: see
-// LICENSE-australian-law-mcp.txt. Changed only to run under vitest against ArkLaw's actText.ts; the two version-diff tests are left out because ArkLaw does not include diffLines.
+// LICENSE-australian-law-mcp.txt. Changed only to run under vitest against Draft360's actText.ts; the two version-diff tests are left out because Draft360 does not include diffLines.
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
 import { findProvision, htmlBlocks, nearest, normaliseSectionNo, parseAct } from './actText';

@@ -2,7 +2,7 @@
  * Check the Acts and sections an AI answer cites against the Federal Register
  * of Legislation (Commonwealth law). Based on the verify_citations tool in
  * australian-law-mcp (MIT, see LICENSE-australian-law-mcp.txt), rebuilt for
- * ArkLaw's panel with stricter rules on what may be called "not found":
+ * Draft360's panel with stricter rules on what may be called "not found":
  *
  *  - A state Act ("(NSW)" etc.) is never looked up on the Commonwealth register.
  *  - An Act whose name only roughly matches a register title is shown as the

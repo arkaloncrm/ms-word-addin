@@ -131,7 +131,7 @@ function LockControl() {
     <div className="gov-action stack">
       <span className="small" style={{ fontWeight: 600 }}>Lock the approved terms</span>
       <p className="small muted" style={{ margin: 0 }}>
-        Make the fields ArkLaw tagged (amounts, dates, defined terms) read-only, so nobody edits the
+        Make the fields Draft360 tagged (amounts, dates, defined terms) read-only, so nobody edits the
         approved numbers after sign-off.
       </p>
       <Button variant={locked ? "default" : "primary"} className="btn--cta" loading={busy} onClick={toggle}>
@@ -265,7 +265,7 @@ export function GovernanceView() {
 
       {integrity === "modified" && (
         <p className="small muted" style={{ margin: 0 }}>
-          This record was changed outside ArkLaw. Re-run the review to re-establish it.
+          This record was changed outside Draft360. Re-run the review to re-establish it.
         </p>
       )}
 

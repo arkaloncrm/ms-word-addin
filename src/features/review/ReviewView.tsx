@@ -502,7 +502,7 @@ export function ReviewView({
                 <Banner tone="info">
                   {state.partial
                     ? "No changes suggested in the sections that were reviewed. Part of the document was not reviewed (see above)."
-                    : `No changes suggested${result.reviewDepth ? ` in ${DEPTH_LABEL[result.reviewDepth]} mode` : ""}. ArkLaw finished the review but can miss issues, so check the contract yourself before relying on this.`}
+                    : `No changes suggested${result.reviewDepth ? ` in ${DEPTH_LABEL[result.reviewDepth]} mode` : ""}. Draft360 finished the review but can miss issues, so check the contract yourself before relying on this.`}
                 </Banner>
               ) : (
                 <div className="stack">
@@ -560,7 +560,7 @@ export function ReviewView({
     <div className="stack review">
       <ViewHeader
         title="Review this contract"
-        info="ArkLaw suggests grounded edits from your side and applies them as native tracked changes. A green Verified badge means we found the exact clause in your document, so it is safe to auto-apply; amber means verify it yourself. The sign-off gate flags when a deal needs manager, partner, or GC approval before you send."
+        info="Draft360 suggests grounded edits from your side and applies them as native tracked changes. A green Verified badge means we found the exact clause in your document, so it is safe to auto-apply; amber means verify it yourself. The sign-off gate flags when a deal needs manager, partner, or GC approval before you send."
         subtitle="Grounded redlines from your side, applied as native tracked changes."
       />
 

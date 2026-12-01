@@ -1,5 +1,5 @@
 /**
- * ArkLaw is built for Australian lawyers. This is the one place that says which
+ * Draft360 is built for Australian lawyers. This is the one place that says which
  * country the add-in works in, which jurisdictions the lawyer can pick, and how a
  * jurisdiction is named to the AI, so nothing quietly falls back to US law.
  */

@@ -51,7 +51,7 @@ function saveContact(v: string) {
 /**
  * Header button + form for trial testers to suggest a feature, typed or
  * dictated. Dictation reuses the composer's live speech-to-text; the tester
- * sees and can correct the transcript before sending, and ArkLaw records no
+ * sees and can correct the transcript before sending, and Draft360 records no
  * audio. Appears only when the server has the feature switched on.
  */
 export function SuggestFeature() {
@@ -144,7 +144,7 @@ function SuggestFeatureForm({ onClose }: { onClose: () => void }) {
       ) : (
         <div className="stack suggest-feature" style={{ gap: 8 }}>
           <p className="small muted" style={{ margin: 0 }}>
-            What would make ArkLaw more useful? Type it, or dictate it and correct the text before sending.
+            What would make Draft360 more useful? Type it, or dictate it and correct the text before sending.
           </p>
           <p className="small suggest-feature__warn" style={{ margin: 0 }}>
             Don't include client or matter details.
@@ -180,7 +180,7 @@ function SuggestFeatureForm({ onClose }: { onClose: () => void }) {
           {voice.supported && (
             <p className="small muted" style={{ margin: 0 }}>
               Dictation turns speech into text using your browser's or Windows' speech service, which receives the
-              audio to transcribe it. ArkLaw itself records and keeps no audio.
+              audio to transcribe it. Draft360 itself records and keeps no audio.
             </p>
           )}
           <Field label="Your name or email (optional, so we can follow up)">

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
-/** What a locked feature says in ArkLaw. One place to change it. */
-export const NOT_YET_NOTE = "Not in ArkLaw yet.";
+/** What a locked feature says in Draft360. One place to change it. */
+export const NOT_YET_NOTE = "Not in Draft360 yet.";
 
 export function LockIcon({ size = 16 }: { size?: number }) {
   return (
@@ -23,10 +23,10 @@ export function LockIcon({ size = 16 }: { size?: number }) {
 }
 
 /**
- * Locked-feature card. Shown where a feature needs data or an account ArkLaw
+ * Locked-feature card. Shown where a feature needs data or an account Draft360
  * does not have yet (case law, legislation, client records), so the lawyer SEES
  * what is missing instead of the feature being hidden or failing on click. It
- * links nowhere: ArkLaw has no hosted plan to send anyone to.
+ * links nowhere: Draft360 has no hosted plan to send anyone to.
  */
 export function UpgradeGate({
   title,
