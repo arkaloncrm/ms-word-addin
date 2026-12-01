@@ -14,4 +14,4 @@ Do not redraw, recolour or simplify the logo. Colours and fonts: `brand-tokens.c
 | src/ui/tokens.css --brand-* | emerald #087B45 and tints | Buttons, links, selected states |
 
 Pending: hand-drawn 16/20/24/32/40 px icons from the designer (the scaled versions are hard to read at 16 px).
-Icon file names are kept so the manifest URLs do not change.
+Icon file names are kept. The manifest adds ?v=draft360 to the icon URLs so Word fetches the new icons instead of its cached ArkLaw ones (seen in desktop Word, 1 Dec 2026). Change the v value whenever the icons change.
